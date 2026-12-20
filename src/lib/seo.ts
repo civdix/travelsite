@@ -127,6 +127,14 @@ export function buildOrganizationJsonLd() {
       { "@type": "Place", name: "Nandgaon" },
     ],
     email: siteConfig.contact.email,
+    ...(siteConfig.contact.person
+      ? {
+          founder: {
+            "@type": "Person",
+            name: siteConfig.contact.person,
+          },
+        }
+      : {}),
     ...(siteConfig.contact.phone ? { telephone: siteConfig.contact.phone } : {}),
     address: {
       "@type": "PostalAddress",

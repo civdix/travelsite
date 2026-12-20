@@ -58,6 +58,9 @@ const siteDescription =
   (process.env.NEXT_PUBLIC_SITE_DESCRIPTION ?? "").trim() ||
   "Plan your sacred journey to Vrindavan, Mathura, Govardhan, Barsana, and Braj with verified temple timings, practical itineraries, local transport tips, and expert travel guides.";
 
+const contactPerson =
+  (process.env.NEXT_PUBLIC_CONTACT_PERSON ?? "").trim() || "Chetan Sharma";
+
 const contactEmail =
   (process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "").trim() ||
   `info@${siteDomain}`;
@@ -94,6 +97,7 @@ export const siteConfig = {
   foundedYear: 2024,
   editorialTeamName: `${siteName} Editorial Desk`,
   contact: {
+    person: contactPerson,
     email: contactEmail,
     phone: contactPhone,
     phoneHref: contactPhone ? `tel:${sanitizePhoneHref(contactPhone)}` : "",

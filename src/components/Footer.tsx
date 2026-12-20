@@ -35,6 +35,11 @@ export function Footer() {
             </p>
 
             <div className="mt-6 space-y-2.5 text-sm text-cream/85">
+              {siteConfig.contact.person && (
+                <p className="font-medium text-gold-light">
+                  Contact: {siteConfig.contact.person}
+                </p>
+              )}
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold-light" />
                 <span>{siteConfig.contact.address}</span>

@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Clock, MessageCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Clock, MessageCircle, User } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -44,6 +44,20 @@ export default function ContactPage() {
                 Direct Contact Details
               </h2>
               <div className="mt-5 space-y-4 text-sm text-brown-mid">
+                {siteConfig.contact.person && (
+                  <div className="flex items-start gap-3">
+                    <User className="mt-0.5 h-5 w-5 shrink-0 text-saffron" />
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-wider text-brown-muted">
+                        Contact Person
+                      </p>
+                      <p className="font-semibold text-brown">
+                        {siteConfig.contact.person}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
                 <div className="flex items-start gap-3">
                   <Mail className="mt-0.5 h-5 w-5 shrink-0 text-saffron" />
                   <div>
