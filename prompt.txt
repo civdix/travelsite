@@ -1,0 +1,510 @@
+PROJECT: Build a World-Class, SEO-Optimized Vrindavan Travel Guide Website
+
+Act as a Senior Full-Stack Developer, Technical SEO Architect, Travel Website Specialist, UI/UX Designer, and Conversion Rate Optimization Expert.
+
+I want you to build a complete, production-ready, modern, highly SEO-optimized travel website focused on Vrindavan, Mathura, and nearby religious and tourist destinations in Uttar Pradesh, India.
+
+The website should be designed to compete with and outperform these existing competitors:
+
+https://vrindavanguide.com
+https://vrindavanguides.com
+
+Our provisional website name and domain:
+
+Vrindavan Travel Guide vrindavantravelguide.com
+
+IMPORTANT: The domain and website name are NOT finalized. Make the entire project configurable from a central configuration system so that I can change the domain, brand name, contact details, social links, and other important settings without modifying multiple files.
+
+1. TECHNOLOGY STACK
+
+First inspect the existing project directory and understand its structure.
+
+If it is an empty project, use a modern SEO-friendly stack:
+
+Next.js (latest stable version)
+TypeScript
+Tailwind CSS
+Modern reusable React components
+Server-side rendering (SSR)
+Static site generation (SSG) wherever appropriate
+Next.js Metadata API
+Optimized image handling
+Clean and scalable folder architecture
+
+Use production-quality code.
+
+Avoid unnecessary dependencies and bloated libraries.
+
+2. CENTRAL CONFIGURATION (VERY IMPORTANT)
+
+Create a central configuration system.
+
+Use environment variables and a central config file.
+
+Example:
+
+.env: NEXT_PUBLIC_SITE_URL=https://vrindavantravelguide.com NEXT_PUBLIC_SITE_NAME=Vrindavan Travel Guide NEXT_PUBLIC_SITE_TAGLINE=Your Complete Vrindavan Travel Guide NEXT_PUBLIC_CONTACT_EMAIL=info@example.com NEXT_PUBLIC_CONTACT_PHONE= NEXT_PUBLIC_WHATSAPP_NUMBER= NEXT_PUBLIC_SITE_LOGO=/images/logo.png
+
+Create a file such as:
+
+src/config/site.ts
+
+All website branding, metadata, URLs, contact details, and business information must come from this central configuration.
+
+Requirements:
+
+Changing the domain should automatically update canonical URLs.
+Sitemap URLs should update automatically.
+robots.txt should use the configured domain.
+Open Graph URLs should update automatically.
+JSON-LD schema URLs should update automatically.
+Internal branding should update wherever applicable.
+Footer and header branding should update automatically.
+
+Do not hardcode the domain anywhere else.
+
+Provide a clear README explaining how to change the domain in one place.
+
+Never expose private environment variables to the browser.
+
+3. WEBSITE DESIGN AND USER EXPERIENCE
+
+Build a premium, visually appealing travel website.
+
+Design inspiration:
+
+Premium travel platforms
+Modern tourism websites
+High-quality Indian pilgrimage websites
+
+Design requirements:
+
+Beautiful and modern homepage.
+Mobile-first responsive design.
+Fast-loading pages.
+Clean navigation.
+Attractive typography.
+Professional color palette inspired by Vrindavan's spiritual heritage.
+Beautiful destination imagery.
+Smooth but lightweight animations.
+Excellent readability.
+Clear call-to-action buttons.
+
+Suggested colors:
+
+Deep saffron
+Cream
+White
+Dark brown
+Subtle gold accents
+
+Avoid an outdated temple-directory design.
+
+The website should look like a premium travel brand, not a basic WordPress blog.
+
+4. WEBSITE STRUCTURE
+
+Create the following pages:
+
+Main Pages
+Homepage
+About Us
+Contact Us
+Privacy Policy
+Terms and Conditions
+Disclaimer
+Sitemap
+Destination Pages
+Vrindavan
+Mathura
+Govardhan
+Barsana
+Nandgaon
+Gokul
+Radha Kund
+Kusum Sarovar
+Raman Reti
+Temple Guides
+
+Create dedicated SEO-friendly pages for:
+
+Banke Bihari Temple
+Prem Mandir
+ISKCON Vrindavan
+Radha Raman Temple
+Radha Vallabh Temple
+Nidhivan
+Rangnath Temple
+Shri Krishna Janmabhoomi
+Dwarkadhish Temple
+Gita Mandir
+
+Each page must contain original, genuinely useful content.
+
+Travel Information
+How to Reach Vrindavan
+How to Reach Mathura
+Best Time to Visit Vrindavan
+Vrindavan Travel Guide
+Mathura Travel Guide
+Vrindavan Itinerary
+1-Day Vrindavan Trip
+2-Day Vrindavan Trip
+3-Day Vrindavan Trip
+Vrindavan Local Transportation
+Vrindavan Travel Tips
+Vrindavan Temple Timings
+Vrindavan Accommodation Guide
+Places to Visit Near Vrindavan
+Additional Sections
+Festivals in Vrindavan
+Holi in Vrindavan
+Janmashtami in Vrindavan
+Vrindavan Parikrama
+Govardhan Parikrama
+Food Guide
+Frequently Asked Questions
+
+Build a scalable content architecture so more pages can be added easily.
+
+5. ADVANCED SEO IMPLEMENTATION
+
+SEO is one of the most important requirements.
+
+I want the website to have an excellent technical SEO foundation and compete for relevant Google search queries.
+
+Implement:
+
+On-page SEO
+Unique SEO title for every page.
+Unique meta description for every page.
+One clear H1 per page.
+Proper H2 and H3 hierarchy.
+SEO-friendly URLs.
+Descriptive image alt attributes.
+Contextual internal linking.
+Breadcrumb navigation.
+Relevant keyword placement.
+Useful FAQs where appropriate.
+Canonical URLs.
+Open Graph metadata.
+Twitter/X card metadata.
+
+Do not keyword-stuff.
+
+Technical SEO
+
+Implement:
+
+Dynamic XML sitemap.
+robots.txt.
+Canonical tags.
+Proper HTTP status codes.
+Clean URL structure.
+Mobile-friendly layouts.
+Image optimization.
+Lazy loading.
+Core Web Vitals optimization.
+Correct redirects where necessary.
+Noindex for pages that should not appear in search engines.
+Pagination SEO where applicable.
+Proper 404 page.
+Structured Data
+
+Implement valid JSON-LD schema where applicable:
+
+Organization
+WebSite
+BreadcrumbList
+Article
+BlogPosting
+TouristAttraction
+Place
+FAQPage only when eligible under current Google guidelines
+LocalBusiness only when representing a genuine business
+
+Never add fake reviews, fake ratings, fake addresses, or fabricated business information.
+
+Validate schema before deployment.
+
+6. KEYWORD AND CONTENT STRATEGY
+
+Build a topical authority structure around Vrindavan and Mathura tourism.
+
+Potential keyword clusters include:
+
+Primary:
+
+Vrindavan travel guide
+Vrindavan tourist places
+Places to visit in Vrindavan
+Vrindavan sightseeing
+Mathura Vrindavan tour guide
+
+Secondary:
+
+Best temples in Vrindavan
+Vrindavan temple timings
+How to reach Vrindavan
+Best time to visit Vrindavan
+Vrindavan itinerary
+Vrindavan sightseeing places
+Mathura tourist places
+Govardhan tourist places
+Barsana tourist places
+
+Long-tail:
+
+What to do in Vrindavan in one day
+How many days are required for Vrindavan
+Best places to visit near Vrindavan
+Vrindavan travel guide for first-time visitors
+Mathura Vrindavan 2 day itinerary
+Distance between Mathura and Vrindavan
+
+Important: Do not blindly target every keyword on every page.
+
+Assign a primary search intent and keyword cluster to each URL.
+
+Avoid keyword cannibalization.
+
+Create a keyword mapping document explaining which page targets which keyword cluster.
+
+Write genuinely useful content instead of repetitive AI-generated filler.
+
+Never fabricate temple timings, entry fees, travel distances, transport availability, or other factual details.
+
+If information is uncertain or changes frequently, clearly indicate that visitors should verify it with official sources.
+
+7. HOMEPAGE DESIGN
+
+Create an exceptional homepage with the following sections:
+
+Hero section with beautiful Vrindavan imagery.
+Strong headline: Explore Vrindavan, Mathura & Braj Bhoomi.
+Short introduction to the destination.
+Popular destinations.
+Famous temples in Vrindavan.
+Best places to visit in Mathura.
+Popular Braj pilgrimage destinations.
+Suggested travel itineraries.
+Travel planning guides.
+Festivals and cultural experiences.
+Latest travel articles.
+Frequently asked questions.
+Strong footer with useful navigation.
+
+Include natural calls to action such as:
+
+Explore Destinations
+Plan Your Vrindavan Trip
+Discover Famous Temples
+Explore Travel Guides
+
+Do not overload the homepage with keywords.
+
+8. BLOG AND CONTENT MANAGEMENT
+
+Create a scalable blog system.
+
+Requirements:
+
+Individual blog article pages.
+Blog listing page.
+Categories.
+Tags.
+Related articles.
+Author information.
+Published date.
+Updated date.
+Reading time.
+Breadcrumbs.
+Article schema.
+Social sharing metadata.
+
+Store content in MDX or another maintainable content system.
+
+Make it easy to publish new articles without changing core components.
+
+9. INTERNAL LINKING ARCHITECTURE
+
+Build a strategic internal linking system.
+
+Examples:
+
+Vrindavan destination page should link to its famous temples.
+Temple pages should link to the Vrindavan travel guide.
+Mathura pages should link to relevant Krishna-related destinations.
+Itinerary pages should link to individual destination guides.
+Travel guides should link to transport and accommodation guides.
+Blog posts should link naturally to relevant destination pages.
+
+Implement breadcrumbs and related-content components.
+
+Avoid random links and excessive exact-match anchor text.
+
+10. PERFORMANCE AND CORE WEB VITALS
+
+Aim for excellent Google PageSpeed Insights performance.
+
+Targets:
+
+LCP: 2.5 seconds or less.
+INP: 200 milliseconds or less.
+CLS: 0.1 or less.
+
+Optimize:
+
+Images.
+Fonts.
+JavaScript bundles.
+CSS.
+Third-party scripts.
+Layout shifts.
+Server rendering.
+Caching.
+
+Avoid unnecessary client-side rendering.
+
+Use server components wherever possible.
+
+11. LOCAL SEO AND CONTACT INFORMATION
+
+Keep the business identity configurable.
+
+Create placeholders for:
+
+Business name
+Phone number
+WhatsApp number
+Email address
+Physical address
+Google Maps URL
+Social media URLs
+
+Do not invent a business address or claim a physical office that does not exist.
+
+Only implement LocalBusiness schema when the business actually qualifies.
+
+12. SECURITY AND CODE QUALITY
+
+Implement:
+
+Secure environment variable handling.
+Input validation.
+Safe form handling.
+Spam protection recommendations.
+Accessible components.
+Semantic HTML.
+Proper error handling.
+Clean TypeScript types.
+Reusable components.
+Consistent naming conventions.
+
+Do not leave broken links or placeholder links that appear functional.
+
+13. COMPETITOR ANALYSIS
+
+Analyze the two competitor websites:
+
+vrindavanguide.com
+vrindavanguides.com
+
+Study their:
+
+Website architecture
+Content structure
+Page types
+Internal linking
+SEO implementation
+User experience
+Content gaps
+Search intent coverage
+
+Identify opportunities to build a better experience and stronger topical coverage.
+
+Do not copy their content, design, branding, or code.
+
+Create an original website with more useful content, better organization, stronger internal linking, and better technical SEO.
+
+If competitor data is unavailable, do not make up findings. Clearly document what could and could not be verified.
+
+14. DEVELOPMENT WORKFLOW
+
+Do not simply generate a landing page or a static design.
+
+Build the actual working project.
+
+Follow this sequence:
+
+PHASE 1: Inspect the project and choose the appropriate architecture.
+
+PHASE 2: Set up the application, dependencies, configuration, and reusable components.
+
+PHASE 3: Build the global layout, navigation, homepage, and footer.
+
+PHASE 4: Build all destination, temple, and travel-guide page templates.
+
+PHASE 5: Implement blog and content management.
+
+PHASE 6: Implement technical SEO, schema, metadata, sitemap, and robots.txt.
+
+PHASE 7: Implement performance and accessibility optimizations.
+
+PHASE 8: Run the application and test it.
+
+PHASE 9: Fix TypeScript errors, build errors, broken links, and responsive design issues.
+
+PHASE 10: Create complete documentation.
+
+IMPORTANT: Work directly inside the project files.
+
+Do not just explain what needs to be done.
+
+Do not stop after building the homepage.
+
+Do not leave TODO comments for core functionality.
+
+If the project is too large to complete in one pass, divide the implementation into phases and continue working until the core production-ready website is functional.
+
+15. FINAL DELIVERABLES
+
+At the end, provide:
+
+Complete working website.
+Clean project architecture.
+Centralized environment/configuration setup.
+Fully responsive UI.
+All requested page templates.
+SEO metadata implementation.
+Dynamic sitemap.
+robots.txt.
+Structured data.
+Internal linking architecture.
+Blog/content system.
+Performance optimizations.
+README documentation.
+Example .env file.
+Deployment instructions.
+
+Also provide a final SEO checklist and explain how to connect Google Search Console and Google Analytics 4.
+
+FINAL INSTRUCTION
+
+Think like a senior developer building a real commercial travel platform.
+
+The objective is NOT simply to create a beautiful website.
+
+The objective is to create a technically excellent, content-rich, trustworthy, user-friendly travel guide that can establish topical authority for Vrindavan, Mathura, and Braj Bhoomi tourism.
+
+Prioritize:
+
+User experience.
+Content quality and factual accuracy.
+Technical SEO.
+Website speed.
+Internal linking.
+Scalability.
+Maintainability.
+
+Start by inspecting the project directory, then begin implementation.

@@ -1,0 +1,9 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brand Emblem">
+  <rect width="48" height="48" rx="14" fill="#2C1B12"/>
+  <rect x="2" y="2" width="44" height="44" rx="12" stroke="#C6923A" stroke-opacity="0.45" stroke-width="1"/>
+  <path d="M24 9C24 9 20.5 14.5 20.5 18C20.5 19.933 22.067 21.5 24 21.5C25.933 21.5 27.5 19.933 27.5 18C27.5 14.5 24 9 24 9Z" fill="#D8A854"/>
+  <path d="M13 33C13 26.8 18.2 23 24 19.8C29.8 23 35 26.8 35 33V35.5H13V33Z" stroke="#FAF5EC" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M19.5 35.5V30C19.5 27.5 21.5 25.5 24 25.5C26.5 25.5 28.5 27.5 28.5 30V35.5" stroke="#D8A854" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M10 35.5H38" stroke="#C6923A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="14" r="1.2" fill="#2C1B12"/>
+</svg>

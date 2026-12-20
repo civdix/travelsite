@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-saffron: #b84a14;
+  --color-saffron-dark: #93380c;
+  --color-saffron-light: #d96b27;
+  --color-saffron-soft: #f9ebe1;
+  --color-cream: #faf5ec;
+  --color-cream-deep: #f1e7d6;
+  --color-sand: #e7d9c2;
+  --color-ivory: #fffcf7;
+  --color-brown: #2c1b12;
+  --color-brown-mid: #4a3123;
+  --color-brown-muted: #6c503e;
+  --color-gold: #c6923a;
+  --color-gold-light: #dfb160;
+  --color-gold-soft: #f7efe0;
+  --color-forest: #1f5c3f;
+  --color-forest-soft: #e6f2ec;
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 12px 32px -12px rgba(44, 27, 18, 0.12),
+    0 2px 8px -2px rgba(44, 27, 18, 0.05);
+  --shadow-card-hover: 0 20px 44px -16px rgba(44, 27, 18, 0.2),
+    0 6px 16px -6px rgba(184, 74, 20, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf5ec;
+  color: #2c1b12;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #faf5ec;
+  color: #2c1b12;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle decorative sacred lattice background for accent sections */
+.bg-sacred-pattern {
+  background-image: radial-gradient(
+      rgba(198, 146, 58, 0.16) 1px,
+      transparent 1px
+    ),
+    radial-gradient(rgba(184, 74, 20, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Editorial prose styling */
+.prose-braj p {
+  color: #4a3123;
+  line-height: 1.8;
+  font-size: 1.03rem;
+}
+
+.prose-braj p + p {
+  margin-top: 1rem;
+}
+
+.prose-braj ul {
+  margin-top: 0.9rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.prose-braj li {
+  color: #4a3123;
+  line-height: 1.65;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.prose-braj li::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.65rem;
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 9999px;
+  background: #c6923a;
+}
+
+/* Smooth lightweight reveal */
+@keyframes fadeUpSoft {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpSoft 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Crisp custom scrollbars for horizontal card rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
